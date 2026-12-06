@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Allure — интернет-магазин (демо-концепт)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/styles.css" />
+    <script src="../assets/app.js" defer></script>
+  </head>
+  <body data-concept="shop">
+    <div class="site-shell">
+      
+      <div class="demo-banner" role="note">
+        <div class="container demo-banner__inner">
+          <span class="demo-banner__label">Демо-концепт, не официальный сайт</span>
+          <a href="https://2gis.ru/ekaterinburg/search/мебель/page/22/firm/70000001115555915/60.574051%2C56.838156?m=60.614562%2C56.891979%2F10.88" target="_blank" rel="noopener noreferrer" class="demo-banner__link">Карточка в 2ГИС</a>
+        </div>
+      </div>
+
+      <div class="utility-bar">
+        <div class="container utility-bar__inner">
+          <nav class="utility-nav" aria-label="Информационные разделы">
+            <a href="#about" class="utility-nav__link" data-nav="about">О магазине</a>
+            <a href="#how" class="utility-nav__link" data-nav="how">Как купить</a>
+            <a href="#delivery" class="utility-nav__link" data-nav="delivery">Доставка</a>
+            <a href="#payment" class="utility-nav__link" data-nav="payment">Оплата</a>
+            <a href="#warranty" class="utility-nav__link" data-nav="warranty">Гарантии</a>
+            <a href="#contacts" class="utility-nav__link" data-nav="contacts">Контакты</a>
+          </nav>
+          <a href="tel:+79623238784" class="utility-phone">+7 (962) 323-87-84</a>
+        </div>
+      </div>
+
+      <header class="site-header">
+        <div class="container site-header__inner">
+          <button type="button" class="menu-toggle" data-menu-toggle aria-label="Меню" aria-expanded="false">
+            <svg class="icon icon--md" data-menu-icon-open viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></svg><svg class="icon icon--md" data-menu-icon-close hidden viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+          </button>
+
+          <a href="#home" class="logo" data-nav="home" aria-label="Allure — на главную"><span class="logo__mark">Allure</span><span class="logo__sub">салон мягкой мебели и матрасов</span></a>
+
+          <a href="#catalog" class="header-catalog-btn" data-nav="catalog" data-open-category="all">
+            <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1" /><rect width="7" height="7" x="14" y="3" rx="1" /><rect width="7" height="7" x="14" y="14" rx="1" /><rect width="7" height="7" x="3" y="14" rx="1" /></svg> Каталог
+          </a>
+
+          <form class="header-search" data-header-search-form role="search">
+            <svg class="icon icon--sm text-muted" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+            <input type="search" data-header-search-input placeholder="Поиск по каталогу…" aria-label="Поиск по каталогу" />
+          </form>
+
+          <div class="header-actions">
+            <a href="#auth" class="header-auth-btn" data-nav="auth">
+              <svg class="icon icon--md" data-auth-icon viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>
+              <span class="user-avatar" data-auth-avatar hidden>П</span>
+              <span class="header-auth-btn__label" data-auth-label>Войти</span>
+            </a>
+
+            <a href="#cart" class="header-cart-btn" data-nav="cart" aria-label="Корзина">
+              <svg class="icon icon--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" /><path d="M3 6h18" /><path d="M16 10a4 4 0 0 1-8 0" /></svg>
+              <span class="cart-badge" data-cart-count hidden>0</span>
+            </a>
+          </div>
+        </div>
+
+        <nav class="mobile-nav" data-mobile-nav hidden aria-label="Мобильное меню">
+          <a href="#catalog" class="mobile-nav__item mobile-nav__item--strong" data-nav="catalog" data-open-category="all">
+            <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1" /><rect width="7" height="7" x="14" y="3" rx="1" /><rect width="7" height="7" x="14" y="14" rx="1" /><rect width="7" height="7" x="3" y="14" rx="1" /></svg> Каталог
+          </a>
+          <a href="#cart" class="mobile-nav__item" data-nav="cart">Корзина</a>
+          <a href="#auth" class="mobile-nav__item" data-nav="auth">Профиль</a>
+          <a href="#about" class="mobile-nav__item" data-nav="about">О магазине</a>
+          <a href="#how" class="mobile-nav__item" data-nav="how">Как купить</a>
+          <a href="#delivery" class="mobile-nav__item" data-nav="delivery">Доставка</a>
+          <a href="#payment" class="mobile-nav__item" data-nav="payment">Оплата</a>
+          <a href="#warranty" class="mobile-nav__item" data-nav="warranty">Гарантии</a>
+          <a href="#contacts" class="mobile-nav__item" data-nav="contacts">Контакты</a>
+        </nav>
+      </header>
+
+      <main class="site-main">
+        
+        <div data-view="home">
+          <section class="container shop-hero">
+            <div class="shop-hero__card">
+              <img src="https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg" alt="Allure" class="shop-hero__img" loading="lazy" />
+              <div class="shop-hero__overlay">
+                <div class="shop-hero__panel">
+                  <h1 class="shop-hero__title">Фабричная мягкая мебель и анатомические матрасы</h1>
+                  <p class="shop-hero__promo">Салон фабрики мягкой мебели и матрасов Allure в Екатеринбурге (ТК «ЭМА»): производство и продажа кроватей, диванов, анатомических матрасов, кресел и пуфов, в том числе по индивидуальным размерам.</p>
+                  <div class="shop-hero__actions">
+                    <button type="button" class="btn btn--clay btn--lg" data-nav="catalog" data-open-category="all">
+                      Перейти в каталог <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                    </button>
+                    <button type="button" class="btn btn--outline btn--lg" data-open-category="beds">Кровати</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          
+          <section class="container section-pad">
+            <h2 class="section-title section-title--sm-5xl">Категории</h2>
+            <div class="categories-grid" style="--cat-cols: 5">
+              
+              <button type="button" class="category-tile" data-open-category="beds">
+                <div class="category-tile__media">
+                  <img src="https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg" alt="Кровати" class="category-tile__img" loading="lazy" />
+                </div>
+                <p class="category-tile__name">Кровати</p>
+                
+              </button>
+              <button type="button" class="category-tile" data-open-category="sofas">
+                <div class="category-tile__media">
+                  <img src="https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg" alt="Диваны" class="category-tile__img" loading="lazy" />
+                </div>
+                <p class="category-tile__name">Диваны</p>
+                
+              </button>
+              <button type="button" class="category-tile" data-open-category="mattresses">
+                <div class="category-tile__media">
+                  <img src="https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg" alt="Матрасы и топперы" class="category-tile__img" loading="lazy" />
+                </div>
+                <p class="category-tile__name">Матрасы и топперы</p>
+                
+              </button>
+              <button type="button" class="category-tile" data-open-category="armchairs">
+                <div class="category-tile__media">
+                  <img src="https://cdn.magicpatterns.com/patterns/generated-images/ad4f052c-a861-4c3a-aaca-bab6a853aca0.jpg" alt="Кресла" class="category-tile__img" loading="lazy" />
+                </div>
+                <p class="category-tile__name">Кресла</p>
+                
+              </button>
+              <button type="button" class="category-tile" data-open-category="poufs">
+                <div class="category-tile__media">
+                  <img src="https://cdn.magicpatterns.com/patterns/generated-images/5a3acf99-5de6-4456-b2ef-92a820175577.jpg" alt="Пуфы" class="category-tile__img" loading="lazy" />
+                </div>
+                <p class="category-tile__name">Пуфы</p>
+                
+              </button>
+            </div>
+          </section>
+          
+          <section class="section-band">
+            <div class="container section-pad">
+              <div class="section-head">
+                <h2 class="section-title section-title--sm-5xl">Популярные товары</h2>
+                <button type="button" class="section-link" data-nav="catalog" data-open-category="all">
+                  Все товары <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                </button>
+              </div>
+              <div class="products-grid-4">
+                
+              <article class="product-card" data-product-card data-id="allure-beds" data-cat="beds" data-price="0" data-stock="false" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="allure-beds"><img src="https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg" alt="Кровати («Дольче Вита», «Бруно», «Аллюр» и др.)" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="allure-beds">
+         <h3 class="product-card__title">Кровати («Дольче Вита», «Бруно», «Аллюр» и др.)</h3>
+         
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="allure-beds">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="allure-sofas" data-cat="sofas" data-price="0" data-stock="false" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="allure-sofas"><img src="https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg" alt="Диваны («Денвер», «Элеганте», «Клауд», «Вегас», «София»)" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="allure-sofas">
+         <h3 class="product-card__title">Диваны («Денвер», «Элеганте», «Клауд», «Вегас», «София»)</h3>
+         
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="allure-sofas">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="allure-mattresses" data-cat="mattresses" data-price="0" data-stock="false" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="allure-mattresses"><img src="https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg" alt="Анатомические матрасы и топперы" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="allure-mattresses">
+         <h3 class="product-card__title">Анатомические матрасы и топперы</h3>
+         
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="allure-mattresses">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="allure-armchairs" data-cat="armchairs" data-price="0" data-stock="false" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="allure-armchairs"><img src="https://cdn.magicpatterns.com/patterns/generated-images/ad4f052c-a861-4c3a-aaca-bab6a853aca0.jpg" alt="Интерьерные кресла («Мегаполис», «Винни»)" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="allure-armchairs">
+         <h3 class="product-card__title">Интерьерные кресла («Мегаполис», «Винни»)</h3>
+         
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="allure-armchairs">В корзину</button></div>
+                
+              </article>
+              </div>
+            </div>
+          </section>
+          
+          <section class="container section-pad">
+            <div class="service-strip">
+              
+              <button type="button" class="service-strip__item" data-nav="delivery">
+                <span class="service-strip__head">Фабрика<svg class="icon icon--md service-strip__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></span>
+                <span class="service-strip__title">Размеры и ткани на выбор</span>
+                <span class="service-strip__text">Фабричное производство с возможностью изготовления мебели по индивидуальным размерам и выбора обивочных тканей.</span>
+              </button>
+              <button type="button" class="service-strip__item" data-nav="payment">
+                <span class="service-strip__head">18 мес.<svg class="icon icon--md service-strip__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></span>
+                <span class="service-strip__title">Гарантия и срок службы</span>
+                <span class="service-strip__text">Стандартный гарантийный срок и срок службы на продукцию составляет 18 месяцев со дня передачи товара потребителю.</span>
+              </button>
+              <button type="button" class="service-strip__item" data-nav="warranty">
+                <span class="service-strip__head">Под ключ<svg class="icon icon--md service-strip__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></span>
+                <span class="service-strip__title">Фирменная доставка и сборка</span>
+                <span class="service-strip__text">Фирменная доставка включает подъём, сборку мебели и вынос упаковочного мусора.</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="container account-prompt" data-guest-only>
+            <div class="account-prompt__box">
+              <div>
+                <h2 class="account-prompt__title">Личный кабинет покупателя</h2>
+                <p class="account-prompt__text">
+                  Демо-раздел профиля: сохранение корзины в браузере и быстрый переход к оформлению заказа.
+                </p>
+              </div>
+              <button type="button" class="btn btn--paper btn--xl" data-nav="auth" data-auth-initial="register">
+                Открыть профиль
+              </button>
+            </div>
+          </section>
+        </div>
+        
+        <div data-view="catalog" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current" data-catalog-crumb>Каталог</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title" data-catalog-title>Каталог</h1>
+              <p class="page-intro__lead" data-catalog-lead>Салон фабрики мягкой мебели и матрасов Allure в Екатеринбурге (ТК «ЭМА»): производство и продажа кроватей, диванов, анатомических матрасов, кресел и пуфов, в том числе по индивидуальным размерам.</p>
+            </div>
+          </section>
+
+          <div class="container catalog-layout">
+            <aside class="catalog-sidebar" aria-label="Категории каталога">
+              <ul class="catalog-cats">
+                <li>
+                  <button type="button" class="catalog-cat-btn is-active" data-category-filter="all">
+                    <span>Все товары</span>
+                    <span class="catalog-cat-btn__count">5</span>
+                  </button>
+                </li>
+                
+                <li>
+                  <button type="button" class="catalog-cat-btn" data-category-filter="beds">
+                    <span>Кровати</span>
+                    
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="catalog-cat-btn" data-category-filter="sofas">
+                    <span>Диваны</span>
+                    
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="catalog-cat-btn" data-category-filter="mattresses">
+                    <span>Матрасы и топперы</span>
+                    
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="catalog-cat-btn" data-category-filter="armchairs">
+                    <span>Кресла</span>
+                    
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="catalog-cat-btn" data-category-filter="poufs">
+                    <span>Пуфы</span>
+                    
+                  </button>
+                </li>
+              </ul>
+            </aside>
+
+            <div class="catalog-content">
+              <div class="catalog-toolbar">
+                <span class="catalog-count"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4" /><line x1="10" x2="3" y1="4" y2="4" /><line x1="21" x2="12" y1="12" y2="12" /><line x1="8" x2="3" y1="12" y2="12" /><line x1="21" x2="16" y1="20" y2="20" /><line x1="12" x2="3" y1="20" y2="20" /><line x1="14" x2="14" y1="2" y2="6" /><line x1="8" x2="8" y1="10" y2="14" /><line x1="16" x2="16" y1="18" y2="22" /></svg><span data-catalog-count>5 товаров</span></span>
+                
+                
+                
+              </div>
+
+              <div class="catalog-empty" data-catalog-empty hidden>
+                <p class="catalog-empty__title">Ничего не нашлось</p>
+                <p class="catalog-empty__text">Попробуйте сбросить фильтры или выбрать другую категорию.</p>
+                <button type="button" class="btn btn--ink catalog-empty__btn" data-catalog-reset>Сбросить фильтры</button>
+              </div>
+
+              <div class="catalog-grid" data-catalog-grid>
+                
+              <article class="product-card" data-product-card data-id="allure-beds" data-cat="beds" data-price="0" data-stock="false" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="allure-beds"><img src="https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg" alt="Кровати («Дольче Вита», «Бруно», «Аллюр» и др.)" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="allure-beds">
+         <h3 class="product-card__title">Кровати («Дольче Вита», «Бруно», «Аллюр» и др.)</h3>
+         
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="allure-beds">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="allure-sofas" data-cat="sofas" data-price="0" data-stock="false" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="allure-sofas"><img src="https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg" alt="Диваны («Денвер», «Элеганте», «Клауд», «Вегас», «София»)" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="allure-sofas">
+         <h3 class="product-card__title">Диваны («Денвер», «Элеганте», «Клауд», «Вегас», «София»)</h3>
+         
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="allure-sofas">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="allure-mattresses" data-cat="mattresses" data-price="0" data-stock="false" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="allure-mattresses"><img src="https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg" alt="Анатомические матрасы и топперы" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="allure-mattresses">
+         <h3 class="product-card__title">Анатомические матрасы и топперы</h3>
+         
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="allure-mattresses">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="allure-armchairs" data-cat="armchairs" data-price="0" data-stock="false" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="allure-armchairs"><img src="https://cdn.magicpatterns.com/patterns/generated-images/ad4f052c-a861-4c3a-aaca-bab6a853aca0.jpg" alt="Интерьерные кресла («Мегаполис», «Винни»)" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="allure-armchairs">
+         <h3 class="product-card__title">Интерьерные кресла («Мегаполис», «Винни»)</h3>
+         
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="allure-armchairs">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="allure-poufs" data-cat="poufs" data-price="0" data-stock="false" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="allure-poufs"><img src="https://cdn.magicpatterns.com/patterns/generated-images/5a3acf99-5de6-4456-b2ef-92a820175577.jpg" alt="Пуфы овальные и кубические (серия «Бейсик»)" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="allure-poufs">
+         <h3 class="product-card__title">Пуфы овальные и кубические (серия «Бейсик»)</h3>
+         
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="allure-poufs">В корзину</button></div>
+                
+              </article>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div data-view="product" hidden>
+          <div class="container product-crumb-wrap">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <a href="#catalog" data-product-cat-link data-open-category="all">Каталог</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current" data-product-crumb>Кровати («Дольче Вита», «Бруно», «Аллюр» и др.)</span>
+            </p>
+          </div>
+
+          <section class="container product-main">
+            <div class="product-gallery">
+              <div class="product-gallery__stage">
+                <img src="https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg" alt="Кровати («Дольче Вита», «Бруно», «Аллюр» и др.)" class="product-gallery__img" data-gallery-main />
+              </div>
+              <div class="product-gallery__thumbs" data-gallery-thumbs></div>
+            </div>
+
+            <div class="product-buy">
+              <span class="product-buy__badge" data-product-tag hidden></span>
+              <h1 class="product-buy__title" data-product-name>Кровати («Дольче Вита», «Бруно», «Аллюр» и др.)</h1>
+              <p class="product-buy__meta" data-product-meta></p>
+
+              <div class="product-buy__prices" data-product-prices hidden>
+                <span class="product-buy__price" data-product-price></span>
+                <span class="product-buy__old-price" data-product-old-price hidden></span>
+              </div>
+
+              <div class="product-buy__actions">
+                <button type="button" class="btn btn--clay btn--xl btn--primary-add" data-product-add>
+                  <svg class="icon icon--sm" data-product-add-check hidden viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  <span data-product-add-text>Добавить в корзину</span>
+                </button>
+                <button type="button" class="btn btn--outline btn--xl" data-nav="cart">Перейти в корзину</button>
+              </div>
+
+              <ul class="product-perks">
+                <li class="product-perks__item">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" /><path d="M15 18H9" /><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" /><circle cx="17" cy="18" r="2" /><circle cx="7" cy="18" r="2" /></svg>
+                  <span>Условия доставки — <button type="button" class="inline-link" data-nav="delivery">подробнее</button></span>
+                </li>
+                <li class="product-perks__item">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>
+                  <span>Информация о гарантии — <button type="button" class="inline-link" data-nav="warranty">подробнее</button></span>
+                </li>
+                <li class="product-perks__item">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg>
+                  <span>Способы оплаты — <button type="button" class="inline-link" data-nav="payment">подробнее</button></span>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="container product-specs" data-product-specs-section hidden>
+            <h2 class="section-title">Характеристики</h2>
+            <dl class="specs-list" data-product-specs-list></dl>
+          </section>
+
+          <section class="container product-similar" data-product-similar-section hidden>
+            <h2 class="section-title">Смотрите также</h2>
+            <div class="products-grid-4" data-similar-grid></div>
+          </section>
+        </div>
+        
+        <div data-view="cart" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">Корзина и оформление</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Корзина</h1>
+              <p class="page-intro__lead">Демо-оформление заказа работает локально в браузере без отправки на сервер.</p>
+            </div>
+          </section>
+
+          <section class="container">
+            <div class="catalog-empty" data-cart-empty>
+              <p class="catalog-empty__title">Корзина пока пуста</p>
+              <p class="catalog-empty__text">Добавьте позиции из каталога, чтобы проверить сценарий оформления.</p>
+              <button type="button" class="btn btn--ink catalog-empty__btn" data-nav="catalog" data-open-category="all">
+                Перейти в каталог
+              </button>
+            </div>
+
+            <div class="cart-layout" data-cart-filled hidden>
+              <div>
+                <ul class="cart-list" data-cart-list></ul>
+              </div>
+
+              <aside class="cart-summary-card">
+                <h2 class="channels-card__title">Оформление (демо)</h2>
+                <div class="cart-summary__row">
+                  <span class="text-muted">Выбрано</span>
+                  <span class="font-semibold" data-cart-summary-count>0 товаров</span>
+                </div>
+                <div class="cart-summary__row cart-summary__total" data-cart-summary-total-row hidden>
+                  <span>Итого</span>
+                  <span data-cart-summary-total></span>
+                </div>
+
+                <form class="form-stack" data-checkout-form>
+                  <label class="field">
+                    <span class="field__label">Имя</span>
+                    <input type="text" name="name" placeholder="Ваше имя" class="input" />
+                  </label>
+                  <label class="field">
+                    <span class="field__label">Телефон</span>
+                    <input type="tel" name="phone" placeholder="+7" class="input" />
+                  </label>
+                  <label class="field">
+                    <span class="field__label">Адрес доставки (Екатеринбург)</span>
+                    <input type="text" name="address" placeholder="Улица, дом, квартира" class="input" />
+                  </label>
+                  <button type="submit" class="btn btn--clay btn--xl btn--full">Оформить демо-заказ</button>
+                  <p class="form-legal">Демо-концепт: реальная оплата и передача данных отключены.</p>
+                </form>
+
+                <div class="form-success-card form-success-card--paper" data-checkout-success hidden style="margin-top: 20px">
+                  <span class="form-success-card__icon" aria-hidden="true"><svg class="icon icon--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span>
+                  <p class="form-success-card__title">Демо-заказ оформлен</p>
+                  <p class="text-muted">Сценарий проверен локально. Данные никуда не отправлены.</p>
+                </div>
+              </aside>
+            </div>
+          </section>
+        </div>
+        
+        <div data-view="auth" hidden>
+          <section class="container auth-section">
+            <div class="auth-panel" data-auth-panel>
+              <h1 class="auth-title" data-auth-heading>Вход</h1>
+              <p class="auth-subtitle" data-auth-subtitle>Демо-вход для просмотра профиля и сохранённой корзины.</p>
+
+              <div class="segmented" role="tablist">
+                <button type="button" class="segmented__btn is-active" data-auth-tab="login" role="tab" aria-selected="true">Вход</button>
+                <button type="button" class="segmented__btn" data-auth-tab="register" role="tab" aria-selected="false">Регистрация</button>
+              </div>
+
+              <form class="form-stack" data-auth-form>
+                <label class="field" data-register-only hidden>
+                  <span class="field__label">Имя</span>
+                  <input type="text" name="name" placeholder="Ваше имя" class="input" data-auth-name-input />
+                </label>
+                <label class="field">
+                  <span class="field__label">Email или телефон</span>
+                  <input type="text" name="email" placeholder="example@mail.ru" class="input" />
+                </label>
+                <label class="field">
+                  <span class="field__label">Пароль</span>
+                  <div class="input-password-wrap">
+                    <input type="password" name="password" value="demo2025" class="input input--password" data-password-input />
+                    <button type="button" class="password-toggle" data-password-toggle aria-label="Показать пароль">
+                      <svg class="icon icon--sm" data-eye-show viewBox="0 0 24 24" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></svg><svg class="icon icon--sm" data-eye-hide hidden viewBox="0 0 24 24" aria-hidden="true"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49" /><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" /><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" /><path d="m2 2 20 20" /></svg>
+                    </button>
+                  </div>
+                </label>
+                <button type="submit" class="btn btn--ink btn--xl" style="margin-top: 8px" data-auth-submit>Войти</button>
+                <p class="form-legal">Демо-интерфейс профиля: авторизация эмулируется локально в браузере.</p>
+              </form>
+            </div>
+
+            <div class="account-view" data-account-view hidden>
+              <h1 class="auth-title">Здравствуйте, <span data-account-name>Покупатель</span></h1>
+              <p class="auth-subtitle">Вы находитесь в демонстрационном профиле «Allure».</p>
+              <div class="account-actions">
+                <button type="button" class="btn btn--ink btn--md" data-nav="catalog" data-open-category="all">Перейти в каталог</button>
+                <button type="button" class="btn btn--clay btn--md" data-nav="cart">Открыть корзину</button>
+                <button type="button" class="btn btn--outline btn--md" data-sign-out><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" /><polyline points="16 17 21 12 16 7" /><line x1="21" x2="9" y1="12" y2="12" /></svg> Выйти</button>
+              </div>
+            </div>
+
+            <div class="auth-visual">
+              <img src="https://cdn.magicpatterns.com/patterns/generated-images/50f28fe0-c854-4897-82f5-5fe08e6e828d.jpg" alt="Allure" class="auth-visual__img" loading="lazy" onerror="this.onerror=null;this.src='https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg'" />
+              <div class="auth-visual__quote">
+                <p class="auth-visual__quote-text">Allure</p>
+                <p class="auth-visual__quote-author">Екатеринбург · Демо-концепт</p>
+              </div>
+            </div>
+          </section>
+        </div>
+        
+        <div data-view="about" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">О магазине</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Салон фабрики мягкой мебели Allure</h1>
+              <p class="page-intro__lead">Фабричная мягкая мебель и анатомические матрасы в Екатеринбурге, включая изготовление по индивидуальным размерам.</p>
+            </div>
+          </section>
+
+          <section class="container">
+            <img src="https://cdn.magicpatterns.com/patterns/generated-images/50f28fe0-c854-4897-82f5-5fe08e6e828d.jpg" alt="Allure" class="about-banner" loading="lazy" />
+            <dl class="facts-grid">
+                    
+                    <div>
+                      <dt class="facts-grid__value">5,0</dt>
+                      <dd class="facts-grid__label">оценка покупателей</dd>
+                    </div>
+                    <div>
+                      <dt class="facts-grid__value">18 мес.</dt>
+                      <dd class="facts-grid__label">гарантия и срок службы продукции</dd>
+                    </div>
+                    <div>
+                      <dt class="facts-grid__value">4–6 нед.</dt>
+                      <dd class="facts-grid__label">средний срок изготовления под заказ</dd>
+                    </div>
+                  </dl>
+          </section>
+
+          <section class="container about-story">
+                  <div>
+                    <h2 class="section-title section-title--sm-5xl section-title--snug">Особенности работы</h2>
+                    <ol class="principles-list">
+                      
+                      <li class="principles-list__item">
+                        <h3 class="principles-list__title">Акции на выставочные образцы</h3>
+                        <p class="principles-list__text">В салоне проходят регулярные акции и скидки на выставочные образцы и отдельные категории продукции.</p>
+                      </li>
+                      <li class="principles-list__item">
+                        <h3 class="principles-list__title">Контакты салона и фабрики</h3>
+                        <p class="principles-list__text">По заказам можно обращаться в салон в ТК «ЭМА» (+7 (962) 323-87-84) и по телефону фабрики / интернет-магазина +7 (351) 701-11-86.</p>
+                      </li>
+                    </ol>
+                  </div>
+                  <figure>
+                    <img src="https://cdn.magicpatterns.com/patterns/generated-images/44c0c41b-5909-4593-be36-1f6758183959.jpg" alt="Allure" class="about-workshop-img" loading="lazy" />
+                    
+                  </figure>
+                </section>
+        </div>
+        
+        <div data-view="how" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">Как купить</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Как купить</h1>
+              <p class="page-intro__lead">Оформить покупку или индивидуальный заказ можно в партнерском салоне в ТК «ЭМА», по телефону или на сайте.</p>
+            </div>
+          </section>
+
+          <section class="container how-layout">
+            <ol class="steps-list">
+                    
+                    <li class="step-item">
+                      <span class="step-item__line" aria-hidden="true"></span>
+                      <span class="step-item__num">1</span>
+                      <div class="step-item__body">
+                        <h2 class="step-item__title">Выберите модель и комплектацию</h2>
+                        <p class="step-item__text">Подберите кровать, диван, матрас, кресло или пуф и выберите обивочную ткань.</p>
+                      </div>
+                    </li>
+                    <li class="step-item">
+                      <span class="step-item__line" aria-hidden="true"></span>
+                      <span class="step-item__num">2</span>
+                      <div class="step-item__body">
+                        <h2 class="step-item__title">Согласуйте изготовление</h2>
+                        <p class="step-item__text">Средний срок изготовления мебели под заказ составляет около 4–6 недель.</p>
+                      </div>
+                    </li>
+                    <li class="step-item">
+                      
+                      <span class="step-item__num">3</span>
+                      <div class="step-item__body">
+                        <h2 class="step-item__title">Оформите доставку и сборку</h2>
+                        <p class="step-item__text">Условия доставки, подъёма и сборки согласовываются при оформлении заказа.</p>
+                      </div>
+                    </li>
+                  </ol>
+
+            <aside class="channels-card">
+              <h2 class="channels-card__title">Каналы связи</h2>
+              <ul class="channels-list">
+                <li class="channels-list__item"><svg class="icon icon--sm text-clay" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg><div><p class="font-semibold">По телефону</p><p class="channels-list__text">+7 (962) 323-87-84</p></div></li>
+                <li class="channels-list__item"><svg class="icon icon--md" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7" /><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" /><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4" /><path d="M2 7h20" /></svg><div><p class="font-semibold">В салоне</p><p class="channels-list__text">г. Екатеринбург, Верх-Исетский бульвар, 13, корпус А, 2 этаж, секция 204 · Ежедневно 10:00–20:00</p></div></li>
+                <li class="channels-list__item"><svg class="icon icon--md" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg><div><p class="font-semibold">2ГИС</p><p class="channels-list__text"><a href="https://2gis.ru/ekaterinburg/search/мебель/page/22/firm/70000001115555915/60.574051%2C56.838156?m=60.614562%2C56.891979%2F10.88" target="_blank" rel="noopener noreferrer" class="inline-link">Открыть карточку компании</a></p></div></li>
+              </ul>
+              <button type="button" class="btn btn--clay btn--xl btn--full channels-card__cta" data-nav="catalog" data-open-category="all">
+                Перейти в каталог
+              </button>
+            </aside>
+          </section>
+        </div>
+        
+        <div data-view="delivery" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">Доставка</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Доставка и сборка</h1>
+              <p class="page-intro__lead">Условия доставки, подъема и сборки согласовываются при оформлении заказа; фирменная доставка включает подъем, сборку и вынос упаковочного мусора.</p>
+            </div>
+            
+          </section>
+
+          
+
+          
+
+          
+        </div>
+        
+        <div data-view="payment" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">Оплата</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Оплата</h1>
+              
+            </div>
+          </section>
+
+          
+
+          <section class="container" style="padding-bottom: 80px">
+                  <div class="info-note-box">Доступные способы оплаты уточняйте в салоне «Allure» по телефону +7 (962) 323-87-84.</div>
+                </section>
+        </div>
+        
+        <div data-view="warranty" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">Гарантии</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Гарантии и возврат</h1>
+              <p class="page-intro__lead">Стандартный гарантийный срок и срок службы на продукцию — 18 месяцев со дня передачи товара потребителю.</p>
+            </div>
+          </section>
+
+          <section class="container warranty-top">
+                  <div>
+                          <h2 class="section-title">Сроки гарантии</h2>
+                          <dl class="warranty-terms">
+                            
+                            <div class="warranty-terms__row">
+                              <dt class="warranty-terms__part">Продукция Allure</dt>
+                              <dd class="warranty-terms__term warranty-terms__term--compact">18 месяцев</dd>
+                              <dd class="warranty-terms__note">со дня передачи товара потребителю</dd>
+                            </div>
+                          </dl>
+                        </div>
+                  
+                </section>
+
+          
+        </div>
+        
+        <div data-view="contacts" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">Контакты</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Контакты</h1>
+              
+            </div>
+            <div class="contact-strip">
+      <a href="tel:+79623238784" class="contact-strip__item">
+        <span class="contact-strip__label"><svg class="icon icon--sm text-clay" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg> Телефон</span>
+        <span class="contact-strip__val">+7 (962) 323-87-84</span>
+        <span class="text-muted" style="font-size: 14px">Ежедневно 10:00–20:00</span>
+      </a>
+      <a href="mailto:order-site@mebelallure.ru" class="contact-strip__item">
+        <span class="contact-strip__label"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg> Почта</span>
+        <span class="contact-strip__val">order-site@mebelallure.ru</span>
+      </a>
+      <a href="https://2gis.ru/ekaterinburg/search/мебель/page/22/firm/70000001115555915/60.574051%2C56.838156?m=60.614562%2C56.891979%2F10.88" target="_blank" rel="noopener noreferrer" class="contact-strip__item">
+        <span class="contact-strip__label"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg> 2ГИС</span>
+        <span class="contact-strip__val">Открыть на карте</span>
+        <span class="text-muted" style="font-size: 14px">Екатеринбург</span>
+      </a></div>
+          </section>
+
+          <section class="container showrooms-section">
+                  <h2 class="section-title">Адреса в городе Екатеринбург</h2>
+                  <div class="showrooms-grid">
+                    <img src="https://cdn.magicpatterns.com/patterns/generated-images/50f28fe0-c854-4897-82f5-5fe08e6e828d.jpg" alt="Allure" class="showrooms-grid__img" loading="lazy" />
+                    <ul class="showrooms-list">
+                      
+                      <li class="showrooms-list__item">
+                        <p class="font-semibold">Партнерский салон-магазин в ТК «ЭМА»</p>
+                        <p class="showrooms-list__meta"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg><span>г. Екатеринбург, Верх-Исетский бульвар, 13, корпус А, 2 этаж, секция 204</span></p>
+                        <p class="showrooms-list__meta showrooms-list__meta--hours"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg><span>Ежедневно 10:00–20:00</span></p>
+                      </li>
+                    </ul>
+                  </div>
+                </section>
+
+          <section class="container contact-form-section">
+            <div>
+              <h2 class="section-title section-title--sm-5xl section-title--snug">Напишите нам</h2>
+              <p class="contact-form-section__lead">Демонстрационная форма обратной связи — сообщения никуда не отправляются.</p>
+            </div>
+
+            <form class="contact-form" data-contact-form>
+              <label class="field">
+                <span class="field__label">Имя</span>
+                <input type="text" name="name" placeholder="Ваше имя" class="input" />
+              </label>
+              <label class="field">
+                <span class="field__label">Email или телефон</span>
+                <input type="text" name="contact" placeholder="+7" class="input" />
+              </label>
+              <label class="field contact-form__full">
+                <span class="field__label">Сообщение</span>
+                <textarea rows="4" name="message" placeholder="Ваш вопрос…" class="input textarea"></textarea>
+              </label>
+              <button type="submit" class="btn btn--ink btn--xl contact-form__submit">Отправить</button>
+            </form>
+
+            <div class="form-success-card" data-contact-success hidden>
+              <span class="form-success-card__icon" aria-hidden="true"><svg class="icon icon--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span>
+              <p class="form-success-card__title">Демо-сообщение принято</p>
+              <p class="text-muted">Это демонстрационный концепт сайта — отправка данных отключена.</p>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      
+      <footer class="site-footer">
+        <div class="container site-footer__grid">
+          <div class="site-footer__brand">
+            <a href="#home" class="logo logo--light" data-nav="home" aria-label="Allure — на главную"><span class="logo__mark">Allure</span><span class="logo__sub">салон мягкой мебели и матрасов</span></a>
+            <p class="site-footer__desc">Салон фабрики мягкой мебели и матрасов Allure в Екатеринбурге (ТК «ЭМА», Верх-Исетский бульвар, 13, корпус А).</p>
+          </div>
+          
+          <div>
+            <p class="site-footer__col-title">Покупателям</p>
+            <ul class="site-footer__list">
+              <li><a href="#how" data-nav="how">Как купить</a></li>
+              <li><a href="#delivery" data-nav="delivery">Доставка</a></li>
+              <li><a href="#payment" data-nav="payment">Оплата</a></li>
+              <li><a href="#warranty" data-nav="warranty">Гарантии</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="site-footer__col-title">Allure</p>
+            <ul class="site-footer__list">
+              <li><a href="#about" data-nav="about">О магазине</a></li>
+              <li><a href="#catalog" data-nav="catalog">Каталог</a></li>
+              <li><a href="#contacts" data-nav="contacts">Контакты</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="site-footer__col-title">Связаться</p>
+            <p class="site-footer__phone"><a href="tel:+79623238784">+7 (962) 323-87-84</a></p><p class="site-footer__meta">Ежедневно 10:00–20:00</p><p class="site-footer__email"><a href="mailto:order-site@mebelallure.ru">order-site@mebelallure.ru</a></p><p class="site-footer__email"><a href="https://2gis.ru/ekaterinburg/search/мебель/page/22/firm/70000001115555915/60.574051%2C56.838156?m=60.614562%2C56.891979%2F10.88" target="_blank" rel="noopener noreferrer">2ГИС · Екатеринбург</a></p>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <p class="container site-footer__copyright">Демо-концепт, не официальный сайт · Allure, Екатеринбург.</p>
+        </div>
+      </footer>
+    </div>
+    <script id="store-data" type="application/json">{"slug":"allure","name":"Allure","concept":"shop","heroImage":"https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg","showroomImage":"https://cdn.magicpatterns.com/patterns/generated-images/50f28fe0-c854-4897-82f5-5fe08e6e828d.jpg","hero":{"description":"Салон фабрики мягкой мебели и матрасов Allure в Екатеринбурге (ТК «ЭМА»): производство и продажа кроватей, диванов, анатомических матрасов, кресел и пуфов, в том числе по индивидуальным размерам."},"categories":[{"id":"beds","name":"Кровати","count":null,"image":null},{"id":"sofas","name":"Диваны","count":null,"image":null},{"id":"mattresses","name":"Матрасы и топперы","count":null,"image":null},{"id":"armchairs","name":"Кресла","count":null,"image":null},{"id":"poufs","name":"Пуфы","count":null,"image":null}],"products":[{"id":"allure-beds","name":"Кровати («Дольче Вита», «Бруно», «Аллюр» и др.)","category":"beds","material":null,"price":null,"oldPrice":null,"size":null,"tag":null,"inStock":null,"image":"https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg","specs":[{"label":"Модификации","value":"прямые, подростковые, двуспальные"}]},{"id":"allure-sofas","name":"Диваны («Денвер», «Элеганте», «Клауд», «Вегас», «София»)","category":"sofas","material":null,"price":null,"oldPrice":null,"size":null,"tag":null,"inStock":null,"image":"https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg","specs":[{"label":"Типы","value":"прямые, угловые и модульные"}]},{"id":"allure-mattresses","name":"Анатомические матрасы и топперы","category":"mattresses","material":null,"price":null,"oldPrice":null,"size":null,"tag":null,"inStock":null,"image":"https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg","specs":[{"label":"Модели","value":"Almaz, Bady, Dual Lux, Maxi Sleep, Medium, Sleep, Soft, Vega и др."}]},{"id":"allure-armchairs","name":"Интерьерные кресла («Мегаполис», «Винни»)","category":"armchairs","material":null,"price":null,"oldPrice":null,"size":null,"tag":null,"inStock":null,"image":"https://cdn.magicpatterns.com/patterns/generated-images/ad4f052c-a861-4c3a-aaca-bab6a853aca0.jpg"},{"id":"allure-poufs","name":"Пуфы овальные и кубические (серия «Бейсик»)","category":"poufs","material":null,"price":null,"oldPrice":null,"size":null,"tag":null,"inStock":null,"image":"https://cdn.magicpatterns.com/patterns/generated-images/5a3acf99-5de6-4456-b2ef-92a820175577.jpg"}]}</script>
+  </body>
+</html>

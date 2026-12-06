@@ -1,0 +1,1103 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Концепт B — Интернет-магазин (пример дизайна)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/styles.css" />
+    <script src="../assets/app.js" defer></script>
+  </head>
+  <body data-concept="shop">
+    <div class="site-shell">
+      
+      <div class="demo-banner" role="note">
+        <div class="container demo-banner__inner">
+          <span class="demo-banner__label">Демо-концепт, не официальный сайт</span>
+          
+        </div>
+      </div>
+
+      <div class="utility-bar">
+        <div class="container utility-bar__inner">
+          <nav class="utility-nav" aria-label="Информационные разделы">
+            <a href="#about" class="utility-nav__link" data-nav="about">О магазине</a>
+            <a href="#how" class="utility-nav__link" data-nav="how">Как купить</a>
+            <a href="#delivery" class="utility-nav__link" data-nav="delivery">Доставка</a>
+            <a href="#payment" class="utility-nav__link" data-nav="payment">Оплата</a>
+            <a href="#warranty" class="utility-nav__link" data-nav="warranty">Гарантии</a>
+            <a href="#contacts" class="utility-nav__link" data-nav="contacts">Контакты</a>
+          </nav>
+          
+        </div>
+      </div>
+
+      <header class="site-header">
+        <div class="container site-header__inner">
+          <button type="button" class="menu-toggle" data-menu-toggle aria-label="Меню" aria-expanded="false">
+            <svg class="icon icon--md" data-menu-icon-open viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></svg><svg class="icon icon--md" data-menu-icon-close hidden viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+          </button>
+
+          
+
+          <a href="#catalog" class="header-catalog-btn" data-nav="catalog" data-open-category="all">
+            <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1" /><rect width="7" height="7" x="14" y="3" rx="1" /><rect width="7" height="7" x="14" y="14" rx="1" /><rect width="7" height="7" x="3" y="14" rx="1" /></svg> Каталог
+          </a>
+
+          <form class="header-search" data-header-search-form role="search">
+            <svg class="icon icon--sm text-muted" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+            <input type="search" data-header-search-input placeholder="Поиск по каталогу…" aria-label="Поиск по каталогу" />
+          </form>
+
+          <div class="header-actions">
+            <a href="#auth" class="header-auth-btn" data-nav="auth">
+              <svg class="icon icon--md" data-auth-icon viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>
+              <span class="user-avatar" data-auth-avatar hidden>П</span>
+              <span class="header-auth-btn__label" data-auth-label>Войти</span>
+            </a>
+
+            <a href="#cart" class="header-cart-btn" data-nav="cart" aria-label="Корзина">
+              <svg class="icon icon--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" /><path d="M3 6h18" /><path d="M16 10a4 4 0 0 1-8 0" /></svg>
+              <span class="cart-badge" data-cart-count hidden>0</span>
+            </a>
+          </div>
+        </div>
+
+        <nav class="mobile-nav" data-mobile-nav hidden aria-label="Мобильное меню">
+          <a href="#catalog" class="mobile-nav__item mobile-nav__item--strong" data-nav="catalog" data-open-category="all">
+            <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1" /><rect width="7" height="7" x="14" y="3" rx="1" /><rect width="7" height="7" x="14" y="14" rx="1" /><rect width="7" height="7" x="3" y="14" rx="1" /></svg> Каталог
+          </a>
+          <a href="#cart" class="mobile-nav__item" data-nav="cart">Корзина</a>
+          <a href="#auth" class="mobile-nav__item" data-nav="auth">Профиль</a>
+          <a href="#about" class="mobile-nav__item" data-nav="about">О магазине</a>
+          <a href="#how" class="mobile-nav__item" data-nav="how">Как купить</a>
+          <a href="#delivery" class="mobile-nav__item" data-nav="delivery">Доставка</a>
+          <a href="#payment" class="mobile-nav__item" data-nav="payment">Оплата</a>
+          <a href="#warranty" class="mobile-nav__item" data-nav="warranty">Гарантии</a>
+          <a href="#contacts" class="mobile-nav__item" data-nav="contacts">Контакты</a>
+        </nav>
+      </header>
+
+      <main class="site-main">
+        
+        <div data-view="home">
+          <section class="container shop-hero">
+            <div class="shop-hero__card">
+              <img src="https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg" alt="" class="shop-hero__img" loading="lazy" />
+              <div class="shop-hero__overlay">
+                <div class="shop-hero__panel">
+                  <h1 class="shop-hero__title">Тёплый дом начинается с правильной мебели</h1>
+                  <p class="shop-hero__promo">Пример структуры интернет-магазина с каталогом, фильтрами, карточкой товара, корзиной, профилем и информационными разделами — сюда добавляются ваш бренд, ассортимент и условия.</p>
+                  <div class="shop-hero__actions">
+                    <button type="button" class="btn btn--clay btn--lg" data-nav="catalog" data-open-category="all">
+                      Перейти в каталог <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                    </button>
+                    <button type="button" class="btn btn--outline btn--lg" data-open-category="sofas">Диваны</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          
+          <section class="container section-pad">
+            <h2 class="section-title section-title--sm-5xl">Категории</h2>
+            <div class="categories-grid" style="--cat-cols: 7">
+              
+              <button type="button" class="category-tile" data-open-category="sofas">
+                <div class="category-tile__media">
+                  <img src="https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg" alt="Диваны" class="category-tile__img" loading="lazy" />
+                </div>
+                <p class="category-tile__name">Диваны</p>
+                
+              </button>
+              <button type="button" class="category-tile" data-open-category="armchairs">
+                <div class="category-tile__media">
+                  <img src="https://cdn.magicpatterns.com/patterns/generated-images/ad4f052c-a861-4c3a-aaca-bab6a853aca0.jpg" alt="Кресла" class="category-tile__img" loading="lazy" />
+                </div>
+                <p class="category-tile__name">Кресла</p>
+                
+              </button>
+              <button type="button" class="category-tile" data-open-category="tables">
+                <div class="category-tile__media">
+                  <img src="https://cdn.magicpatterns.com/patterns/generated-images/86a8197c-7862-46cd-84c3-aae7bde50e3e.jpg" alt="Столы" class="category-tile__img" loading="lazy" />
+                </div>
+                <p class="category-tile__name">Столы</p>
+                
+              </button>
+              <button type="button" class="category-tile" data-open-category="chairs">
+                <div class="category-tile__media">
+                  <img src="https://cdn.magicpatterns.com/patterns/generated-images/7700bf7d-423b-4583-bb17-3a192b02094b.jpg" alt="Стулья" class="category-tile__img" loading="lazy" />
+                </div>
+                <p class="category-tile__name">Стулья</p>
+                
+              </button>
+              <button type="button" class="category-tile" data-open-category="beds">
+                <div class="category-tile__media">
+                  <img src="https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg" alt="Кровати" class="category-tile__img" loading="lazy" />
+                </div>
+                <p class="category-tile__name">Кровати</p>
+                
+              </button>
+              <button type="button" class="category-tile" data-open-category="storage">
+                <div class="category-tile__media">
+                  <img src="https://cdn.magicpatterns.com/patterns/generated-images/55e78069-6440-43f9-9577-b2d906bed95e.jpg" alt="Хранение" class="category-tile__img" loading="lazy" />
+                </div>
+                <p class="category-tile__name">Хранение</p>
+                
+              </button>
+              <button type="button" class="category-tile" data-open-category="lighting">
+                <div class="category-tile__media">
+                  <img src="https://cdn.magicpatterns.com/patterns/generated-images/aec31dcc-9551-44c3-bf4b-629e5d952008.jpg" alt="Освещение" class="category-tile__img" loading="lazy" />
+                </div>
+                <p class="category-tile__name">Освещение</p>
+                
+              </button>
+            </div>
+          </section>
+          
+          <section class="section-band">
+            <div class="container section-pad">
+              <div class="section-head">
+                <h2 class="section-title section-title--sm-5xl">Популярные товары</h2>
+                <button type="button" class="section-link" data-nav="catalog" data-open-category="all">
+                  Все товары <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                </button>
+              </div>
+              <div class="products-grid-4">
+                
+              <article class="product-card" data-product-card data-id="demo-sofa-3" data-cat="sofas" data-price="129900" data-stock="true" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-sofa-3"><img src="https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg" alt="Модульный диван в ткани букле" class="product-card__img" loading="lazy" /></button>
+                  <span class="product-card__tag">Хит</span>
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-sofa-3">
+         <h3 class="product-card__title">Модульный диван в ткани букле</h3>
+         <p class="product-card__material">Букле, массив дерева</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">129&nbsp;900&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-sofa-3">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="demo-armchair-1" data-cat="armchairs" data-price="54900" data-stock="true" data-sale="true">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-armchair-1"><img src="https://cdn.magicpatterns.com/patterns/generated-images/ad4f052c-a861-4c3a-aaca-bab6a853aca0.jpg" alt="Интерьерное кресло на деревянном каркасе" class="product-card__img" loading="lazy" /></button>
+                  <span class="product-card__tag product-card__tag--sale">−15%</span>
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-armchair-1">
+         <h3 class="product-card__title">Интерьерное кресло на деревянном каркасе</h3>
+         <p class="product-card__material">Шерсть, массив ореха</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">54&nbsp;900&nbsp;₽</span><span class="product-card__old-price">64&nbsp;600&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-armchair-1">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="demo-table-120" data-cat="tables" data-price="89900" data-stock="true" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-table-120"><img src="https://cdn.magicpatterns.com/patterns/generated-images/86a8197c-7862-46cd-84c3-aae7bde50e3e.jpg" alt="Обеденный стол из массива, Ø 120" class="product-card__img" loading="lazy" /></button>
+                  <span class="product-card__tag">Новинка</span>
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-table-120">
+         <h3 class="product-card__title">Обеденный стол из массива, Ø 120</h3>
+         <p class="product-card__material">Массив дуба</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">89&nbsp;900&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-table-120">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="demo-chair-1" data-cat="chairs" data-price="18400" data-stock="true" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-chair-1"><img src="https://cdn.magicpatterns.com/patterns/generated-images/7700bf7d-423b-4583-bb17-3a192b02094b.jpg" alt="Обеденный стул с плетёным сиденьем" class="product-card__img" loading="lazy" /></button>
+                  <span class="product-card__tag">Хит</span>
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-chair-1">
+         <h3 class="product-card__title">Обеденный стул с плетёным сиденьем</h3>
+         <p class="product-card__material">Массив дерева, шнур</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">18&nbsp;400&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-chair-1">В корзину</button></div>
+                
+              </article>
+              </div>
+            </div>
+          </section>
+          
+          <section class="container section-pad">
+            <div class="service-strip">
+              
+              <button type="button" class="service-strip__item" data-nav="delivery">
+                <span class="service-strip__head">Доставка<svg class="icon icon--md service-strip__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></span>
+                <span class="service-strip__title">Доставка и сборка</span>
+                <span class="service-strip__text">В этой карточке указываются ваши реальные сроки и условия доставки, подъёма и сборки.</span>
+              </button>
+              <button type="button" class="service-strip__item" data-nav="payment">
+                <span class="service-strip__head">Оплата<svg class="icon icon--md service-strip__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></span>
+                <span class="service-strip__title">Способы оплаты и рассрочка</span>
+                <span class="service-strip__text">Здесь размещаются ваши доступные способы оплаты: карта, СБП, рассрочка или безналичный расчёт.</span>
+              </button>
+              <button type="button" class="service-strip__item" data-nav="warranty">
+                <span class="service-strip__head">Гарантия<svg class="icon icon--md service-strip__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></span>
+                <span class="service-strip__title">Гарантийные условия</span>
+                <span class="service-strip__text">Сроки гарантии и правила возврата заполняются по документам вашей компании.</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="container account-prompt" data-guest-only>
+            <div class="account-prompt__box">
+              <div>
+                <h2 class="account-prompt__title">Личный кабинет покупателя</h2>
+                <p class="account-prompt__text">
+                  Демо-раздел профиля: сохранение корзины в браузере и быстрый переход к оформлению заказа.
+                </p>
+              </div>
+              <button type="button" class="btn btn--paper btn--xl" data-nav="auth" data-auth-initial="register">
+                Открыть профиль
+              </button>
+            </div>
+          </section>
+        </div>
+        
+        <div data-view="catalog" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current" data-catalog-crumb>Каталог</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title" data-catalog-title>Каталог</h1>
+              <p class="page-intro__lead" data-catalog-lead>Пример структуры интернет-магазина с каталогом, фильтрами, карточкой товара, корзиной, профилем и информационными разделами — сюда добавляются ваш бренд, ассортимент и условия.</p>
+            </div>
+          </section>
+
+          <div class="container catalog-layout">
+            <aside class="catalog-sidebar" aria-label="Категории каталога">
+              <ul class="catalog-cats">
+                <li>
+                  <button type="button" class="catalog-cat-btn is-active" data-category-filter="all">
+                    <span>Все товары</span>
+                    <span class="catalog-cat-btn__count">12</span>
+                  </button>
+                </li>
+                
+                <li>
+                  <button type="button" class="catalog-cat-btn" data-category-filter="sofas">
+                    <span>Диваны</span>
+                    
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="catalog-cat-btn" data-category-filter="armchairs">
+                    <span>Кресла</span>
+                    
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="catalog-cat-btn" data-category-filter="tables">
+                    <span>Столы</span>
+                    
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="catalog-cat-btn" data-category-filter="chairs">
+                    <span>Стулья</span>
+                    
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="catalog-cat-btn" data-category-filter="beds">
+                    <span>Кровати</span>
+                    
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="catalog-cat-btn" data-category-filter="storage">
+                    <span>Хранение</span>
+                    
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="catalog-cat-btn" data-category-filter="lighting">
+                    <span>Освещение</span>
+                    
+                  </button>
+                </li>
+              </ul>
+            </aside>
+
+            <div class="catalog-content">
+              <div class="catalog-toolbar">
+                <span class="catalog-count"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4" /><line x1="10" x2="3" y1="4" y2="4" /><line x1="21" x2="12" y1="12" y2="12" /><line x1="8" x2="3" y1="12" y2="12" /><line x1="21" x2="16" y1="20" y2="20" /><line x1="12" x2="3" y1="20" y2="20" /><line x1="14" x2="14" y1="2" y2="6" /><line x1="8" x2="8" y1="10" y2="14" /><line x1="16" x2="16" y1="18" y2="22" /></svg><span data-catalog-count>12 товаров</span></span>
+                <button type="button" class="filter-chip" data-filter-chip="stock">В наличии</button>
+                <button type="button" class="filter-chip" data-filter-chip="sale">Со скидкой</button>
+                <label class="sort-select-wrap">
+                         <span class="sr-only">Сортировка</span>
+                         <select class="sort-select" data-catalog-sort>
+                           <option value="popular">По умолчанию</option>
+                           <option value="cheap">Сначала дешевле</option>
+                           <option value="expensive">Сначала дороже</option>
+                         </select>
+                         <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+                       </label>
+              </div>
+
+              <div class="catalog-empty" data-catalog-empty hidden>
+                <p class="catalog-empty__title">Ничего не нашлось</p>
+                <p class="catalog-empty__text">Попробуйте сбросить фильтры или выбрать другую категорию.</p>
+                <button type="button" class="btn btn--ink catalog-empty__btn" data-catalog-reset>Сбросить фильтры</button>
+              </div>
+
+              <div class="catalog-grid" data-catalog-grid>
+                
+              <article class="product-card" data-product-card data-id="demo-sofa-3" data-cat="sofas" data-price="129900" data-stock="true" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-sofa-3"><img src="https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg" alt="Модульный диван в ткани букле" class="product-card__img" loading="lazy" /></button>
+                  <span class="product-card__tag">Хит</span>
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-sofa-3">
+         <h3 class="product-card__title">Модульный диван в ткани букле</h3>
+         <p class="product-card__material">Букле, массив дерева</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">129&nbsp;900&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-sofa-3">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="demo-armchair-1" data-cat="armchairs" data-price="54900" data-stock="true" data-sale="true">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-armchair-1"><img src="https://cdn.magicpatterns.com/patterns/generated-images/ad4f052c-a861-4c3a-aaca-bab6a853aca0.jpg" alt="Интерьерное кресло на деревянном каркасе" class="product-card__img" loading="lazy" /></button>
+                  <span class="product-card__tag product-card__tag--sale">−15%</span>
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-armchair-1">
+         <h3 class="product-card__title">Интерьерное кресло на деревянном каркасе</h3>
+         <p class="product-card__material">Шерсть, массив ореха</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">54&nbsp;900&nbsp;₽</span><span class="product-card__old-price">64&nbsp;600&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-armchair-1">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="demo-table-120" data-cat="tables" data-price="89900" data-stock="true" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-table-120"><img src="https://cdn.magicpatterns.com/patterns/generated-images/86a8197c-7862-46cd-84c3-aae7bde50e3e.jpg" alt="Обеденный стол из массива, Ø 120" class="product-card__img" loading="lazy" /></button>
+                  <span class="product-card__tag">Новинка</span>
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-table-120">
+         <h3 class="product-card__title">Обеденный стол из массива, Ø 120</h3>
+         <p class="product-card__material">Массив дуба</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">89&nbsp;900&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-table-120">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="demo-chair-1" data-cat="chairs" data-price="18400" data-stock="true" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-chair-1"><img src="https://cdn.magicpatterns.com/patterns/generated-images/7700bf7d-423b-4583-bb17-3a192b02094b.jpg" alt="Обеденный стул с плетёным сиденьем" class="product-card__img" loading="lazy" /></button>
+                  <span class="product-card__tag">Хит</span>
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-chair-1">
+         <h3 class="product-card__title">Обеденный стул с плетёным сиденьем</h3>
+         <p class="product-card__material">Массив дерева, шнур</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">18&nbsp;400&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-chair-1">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="demo-bed-160" data-cat="beds" data-price="98500" data-stock="false" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-bed-160"><img src="https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg" alt="Двуспальная кровать с мягким изголовьем, 160" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-bed-160">
+         <h3 class="product-card__title">Двуспальная кровать с мягким изголовьем, 160</h3>
+         <p class="product-card__material">Лён, деревянный каркас</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">98&nbsp;500&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-bed-160">В корзину</button></div>
+                <p class="product-card__order-note">Под заказ</p>
+              </article>
+              <article class="product-card" data-product-card data-id="demo-dresser" data-cat="storage" data-price="74900" data-stock="true" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-dresser"><img src="https://cdn.magicpatterns.com/patterns/generated-images/55e78069-6440-43f9-9577-b2d906bed95e.jpg" alt="Комод в отделке из натурального шпона" class="product-card__img" loading="lazy" /></button>
+                  <span class="product-card__tag">Новинка</span>
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-dresser">
+         <h3 class="product-card__title">Комод в отделке из натурального шпона</h3>
+         <p class="product-card__material">Шпон дуба, сталь</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">74&nbsp;900&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-dresser">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="demo-lamp" data-cat="lighting" data-price="26900" data-stock="true" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-lamp"><img src="https://cdn.magicpatterns.com/patterns/generated-images/aec31dcc-9551-44c3-bf4b-629e5d952008.jpg" alt="Напольный торшер с текстильным абажуром" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-lamp">
+         <h3 class="product-card__title">Напольный торшер с текстильным абажуром</h3>
+         <p class="product-card__material">Металл, плиссе-лён</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">26&nbsp;900&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-lamp">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="demo-sofa-2" data-cat="sofas" data-price="104900" data-stock="true" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-sofa-2"><img src="https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg" alt="Двухместный диван для компактной гостиной" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-sofa-2">
+         <h3 class="product-card__title">Двухместный диван для компактной гостиной</h3>
+         <p class="product-card__material">Букле, массив дерева</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">104&nbsp;900&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-sofa-2">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="demo-armchair-lounge" data-cat="armchairs" data-price="61900" data-stock="true" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-armchair-lounge"><img src="https://cdn.magicpatterns.com/patterns/generated-images/ad4f052c-a861-4c3a-aaca-bab6a853aca0.jpg" alt="Кресло-лаунж для зоны отдыха" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-armchair-lounge">
+         <h3 class="product-card__title">Кресло-лаунж для зоны отдыха</h3>
+         <p class="product-card__material">Шерсть, орех</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">61&nbsp;900&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-armchair-lounge">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="demo-chair-arm" data-cat="chairs" data-price="22900" data-stock="true" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-chair-arm"><img src="https://cdn.magicpatterns.com/patterns/generated-images/7700bf7d-423b-4583-bb17-3a192b02094b.jpg" alt="Стул с подлокотниками из массива" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-chair-arm">
+         <h3 class="product-card__title">Стул с подлокотниками из массива</h3>
+         <p class="product-card__material">Массив дерева, шнур</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">22&nbsp;900&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-chair-arm">В корзину</button></div>
+                
+              </article>
+              <article class="product-card" data-product-card data-id="demo-table-140" data-cat="tables" data-price="104900" data-stock="false" data-sale="false">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-table-140"><img src="https://cdn.magicpatterns.com/patterns/generated-images/86a8197c-7862-46cd-84c3-aae7bde50e3e.jpg" alt="Круглый обеденный стол, Ø 140" class="product-card__img" loading="lazy" /></button>
+                  
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-table-140">
+         <h3 class="product-card__title">Круглый обеденный стол, Ø 140</h3>
+         <p class="product-card__material">Массив дуба</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">104&nbsp;900&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-table-140">В корзину</button></div>
+                <p class="product-card__order-note">Под заказ</p>
+              </article>
+              <article class="product-card" data-product-card data-id="demo-sideboard" data-cat="storage" data-price="42900" data-stock="true" data-sale="true">
+                <div class="product-card__media">
+                  <button type="button" class="product-card__open" data-open-product="demo-sideboard"><img src="https://cdn.magicpatterns.com/patterns/generated-images/55e78069-6440-43f9-9577-b2d906bed95e.jpg" alt="Компактная тумба для гостиной" class="product-card__img" loading="lazy" /></button>
+                  <span class="product-card__tag product-card__tag--sale">−15%</span>
+                  <button type="button" class="product-card__fav" data-fav-toggle aria-label="В избранное"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg></button>
+                </div>
+                <button type="button" class="product-card__info" data-open-product="demo-sideboard">
+         <h3 class="product-card__title">Компактная тумба для гостиной</h3>
+         <p class="product-card__material">Шпон дуба, сталь</p>
+       </button>
+                <div class="product-card__footer"><div class="product-card__prices"><span class="product-card__price">42&nbsp;900&nbsp;₽</span><span class="product-card__old-price">50&nbsp;500&nbsp;₽</span></div><button type="button" class="btn btn--ink btn--sm" data-add-to-cart="demo-sideboard">В корзину</button></div>
+                
+              </article>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div data-view="product" hidden>
+          <div class="container product-crumb-wrap">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <a href="#catalog" data-product-cat-link data-open-category="all">Каталог</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current" data-product-crumb>Модульный диван в ткани букле</span>
+            </p>
+          </div>
+
+          <section class="container product-main">
+            <div class="product-gallery">
+              <div class="product-gallery__stage">
+                <img src="https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg" alt="Модульный диван в ткани букле" class="product-gallery__img" data-gallery-main />
+              </div>
+              <div class="product-gallery__thumbs" data-gallery-thumbs></div>
+            </div>
+
+            <div class="product-buy">
+              <span class="product-buy__badge" data-product-tag hidden></span>
+              <h1 class="product-buy__title" data-product-name>Модульный диван в ткани букле</h1>
+              <p class="product-buy__meta" data-product-meta></p>
+
+              <div class="product-buy__prices" data-product-prices hidden>
+                <span class="product-buy__price" data-product-price></span>
+                <span class="product-buy__old-price" data-product-old-price hidden></span>
+              </div>
+
+              <div class="product-buy__actions">
+                <button type="button" class="btn btn--clay btn--xl btn--primary-add" data-product-add>
+                  <svg class="icon icon--sm" data-product-add-check hidden viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                  <span data-product-add-text>Добавить в корзину</span>
+                </button>
+                <button type="button" class="btn btn--outline btn--xl" data-nav="cart">Перейти в корзину</button>
+              </div>
+
+              <ul class="product-perks">
+                <li class="product-perks__item">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" /><path d="M15 18H9" /><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" /><circle cx="17" cy="18" r="2" /><circle cx="7" cy="18" r="2" /></svg>
+                  <span>Условия доставки — <button type="button" class="inline-link" data-nav="delivery">подробнее</button></span>
+                </li>
+                <li class="product-perks__item">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>
+                  <span>Информация о гарантии — <button type="button" class="inline-link" data-nav="warranty">подробнее</button></span>
+                </li>
+                <li class="product-perks__item">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg>
+                  <span>Способы оплаты — <button type="button" class="inline-link" data-nav="payment">подробнее</button></span>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="container product-specs" data-product-specs-section hidden>
+            <h2 class="section-title">Характеристики</h2>
+            <dl class="specs-list" data-product-specs-list></dl>
+          </section>
+
+          <section class="container product-similar" data-product-similar-section hidden>
+            <h2 class="section-title">Смотрите также</h2>
+            <div class="products-grid-4" data-similar-grid></div>
+          </section>
+        </div>
+        
+        <div data-view="cart" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">Корзина и оформление</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Корзина</h1>
+              <p class="page-intro__lead">Демо-оформление заказа работает локально в браузере без отправки на сервер.</p>
+            </div>
+          </section>
+
+          <section class="container">
+            <div class="catalog-empty" data-cart-empty>
+              <p class="catalog-empty__title">Корзина пока пуста</p>
+              <p class="catalog-empty__text">Добавьте позиции из каталога, чтобы проверить сценарий оформления.</p>
+              <button type="button" class="btn btn--ink catalog-empty__btn" data-nav="catalog" data-open-category="all">
+                Перейти в каталог
+              </button>
+            </div>
+
+            <div class="cart-layout" data-cart-filled hidden>
+              <div>
+                <ul class="cart-list" data-cart-list></ul>
+              </div>
+
+              <aside class="cart-summary-card">
+                <h2 class="channels-card__title">Оформление (демо)</h2>
+                <div class="cart-summary__row">
+                  <span class="text-muted">Выбрано</span>
+                  <span class="font-semibold" data-cart-summary-count>0 товаров</span>
+                </div>
+                <div class="cart-summary__row cart-summary__total" data-cart-summary-total-row hidden>
+                  <span>Итого</span>
+                  <span data-cart-summary-total></span>
+                </div>
+
+                <form class="form-stack" data-checkout-form>
+                  <label class="field">
+                    <span class="field__label">Имя</span>
+                    <input type="text" name="name" placeholder="Ваше имя" class="input" />
+                  </label>
+                  <label class="field">
+                    <span class="field__label">Телефон</span>
+                    <input type="tel" name="phone" placeholder="+7" class="input" />
+                  </label>
+                  <label class="field">
+                    <span class="field__label">Адрес доставки</span>
+                    <input type="text" name="address" placeholder="Улица, дом, квартира" class="input" />
+                  </label>
+                  <button type="submit" class="btn btn--clay btn--xl btn--full">Оформить демо-заказ</button>
+                  <p class="form-legal">Демо-концепт: реальная оплата и передача данных отключены.</p>
+                </form>
+
+                <div class="form-success-card form-success-card--paper" data-checkout-success hidden style="margin-top: 20px">
+                  <span class="form-success-card__icon" aria-hidden="true"><svg class="icon icon--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span>
+                  <p class="form-success-card__title">Демо-заказ оформлен</p>
+                  <p class="text-muted">Сценарий проверен локально. Данные никуда не отправлены.</p>
+                </div>
+              </aside>
+            </div>
+          </section>
+        </div>
+        
+        <div data-view="auth" hidden>
+          <section class="container auth-section">
+            <div class="auth-panel" data-auth-panel>
+              <h1 class="auth-title" data-auth-heading>Вход</h1>
+              <p class="auth-subtitle" data-auth-subtitle>Демо-вход для просмотра профиля и сохранённой корзины.</p>
+
+              <div class="segmented" role="tablist">
+                <button type="button" class="segmented__btn is-active" data-auth-tab="login" role="tab" aria-selected="true">Вход</button>
+                <button type="button" class="segmented__btn" data-auth-tab="register" role="tab" aria-selected="false">Регистрация</button>
+              </div>
+
+              <form class="form-stack" data-auth-form>
+                <label class="field" data-register-only hidden>
+                  <span class="field__label">Имя</span>
+                  <input type="text" name="name" placeholder="Ваше имя" class="input" data-auth-name-input />
+                </label>
+                <label class="field">
+                  <span class="field__label">Email или телефон</span>
+                  <input type="text" name="email" placeholder="example@mail.ru" class="input" />
+                </label>
+                <label class="field">
+                  <span class="field__label">Пароль</span>
+                  <div class="input-password-wrap">
+                    <input type="password" name="password" value="demo2025" class="input input--password" data-password-input />
+                    <button type="button" class="password-toggle" data-password-toggle aria-label="Показать пароль">
+                      <svg class="icon icon--sm" data-eye-show viewBox="0 0 24 24" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" /><circle cx="12" cy="12" r="3" /></svg><svg class="icon icon--sm" data-eye-hide hidden viewBox="0 0 24 24" aria-hidden="true"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49" /><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" /><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" /><path d="m2 2 20 20" /></svg>
+                    </button>
+                  </div>
+                </label>
+                <button type="submit" class="btn btn--ink btn--xl" style="margin-top: 8px" data-auth-submit>Войти</button>
+                <p class="form-legal">Демо-интерфейс профиля: авторизация эмулируется локально в браузере.</p>
+              </form>
+            </div>
+
+            <div class="account-view" data-account-view hidden>
+              <h1 class="auth-title">Здравствуйте, <span data-account-name>Покупатель</span></h1>
+              <p class="auth-subtitle">Вы находитесь в демонстрационном профиле интернет-магазина.</p>
+              <div class="account-actions">
+                <button type="button" class="btn btn--ink btn--md" data-nav="catalog" data-open-category="all">Перейти в каталог</button>
+                <button type="button" class="btn btn--clay btn--md" data-nav="cart">Открыть корзину</button>
+                <button type="button" class="btn btn--outline btn--md" data-sign-out><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" /><polyline points="16 17 21 12 16 7" /><line x1="21" x2="9" y1="12" y2="12" /></svg> Выйти</button>
+              </div>
+            </div>
+
+            <div class="auth-visual">
+              <img src="https://cdn.magicpatterns.com/patterns/generated-images/50f28fe0-c854-4897-82f5-5fe08e6e828d.jpg" alt="Интерьер" class="auth-visual__img" loading="lazy" onerror="this.onerror=null;this.src='https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg'" />
+              <div class="auth-visual__quote">
+                <p class="auth-visual__quote-text">Личный кабинет покупателя</p>
+                <p class="auth-visual__quote-author">Демо-концепт</p>
+              </div>
+            </div>
+          </section>
+        </div>
+        
+        <div data-view="about" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">О магазине</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">О магазине</h1>
+              <p class="page-intro__lead">В этом разделе размещается история вашей компании, ключевые цифры, описание производства или подбора поставщиков и фотографии шоурума.</p>
+            </div>
+          </section>
+
+          <section class="container">
+            <img src="https://cdn.magicpatterns.com/patterns/generated-images/50f28fe0-c854-4897-82f5-5fe08e6e828d.jpg" alt="" class="about-banner" loading="lazy" />
+            <dl class="facts-grid">
+                    
+                    <div>
+                      <dt class="facts-grid__value">Опыт</dt>
+                      <dd class="facts-grid__label">год основания и стаж работы</dd>
+                    </div>
+                    <div>
+                      <dt class="facts-grid__value facts-grid__value--compact">Ассортимент</dt>
+                      <dd class="facts-grid__label">количество моделей в каталоге</dd>
+                    </div>
+                    <div>
+                      <dt class="facts-grid__value">Салоны</dt>
+                      <dd class="facts-grid__label">выставочные пространства</dd>
+                    </div>
+                    <div>
+                      <dt class="facts-grid__value">Сервис</dt>
+                      <dd class="facts-grid__label">подбор, доставка и сборка</dd>
+                    </div>
+                  </dl>
+          </section>
+
+          <section class="container about-story">
+                  <div>
+                    <h2 class="section-title section-title--sm-5xl section-title--snug">Особенности работы</h2>
+                    <ol class="principles-list">
+                      
+                      <li class="principles-list__item">
+                        <h3 class="principles-list__title">Принцип работы № 1</h3>
+                        <p class="principles-list__text">Здесь описывается подход компании к выбору материалов, каркасов и фурнитуры.</p>
+                      </li>
+                      <li class="principles-list__item">
+                        <h3 class="principles-list__title">Принцип работы № 2</h3>
+                        <p class="principles-list__text">Здесь указываются возможности индивидуального заказа, подбора тканей и консультации.</p>
+                      </li>
+                      <li class="principles-list__item">
+                        <h3 class="principles-list__title">Принцип работы № 3</h3>
+                        <p class="principles-list__text">Здесь раскрываются условия ценообразования, складского наличия и сервиса.</p>
+                      </li>
+                    </ol>
+                  </div>
+                  <figure>
+                    <img src="https://cdn.magicpatterns.com/patterns/generated-images/44c0c41b-5909-4593-be36-1f6758183959.jpg" alt="" class="about-workshop-img" loading="lazy" />
+                    <figcaption class="about-workshop-caption">Подпись к фотографии вашего производства или шоурума.</figcaption>
+                  </figure>
+                </section>
+        </div>
+        
+        <div data-view="how" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">Как купить</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Как купить</h1>
+              <p class="page-intro__lead">Пошаговый сценарий оформления заказа — тексты адаптируются под реальный процесс вашего магазина.</p>
+            </div>
+          </section>
+
+          <section class="container how-layout">
+            <ol class="steps-list">
+                    
+                    <li class="step-item">
+                      <span class="step-item__line" aria-hidden="true"></span>
+                      <span class="step-item__num">1</span>
+                      <div class="step-item__body">
+                        <h2 class="step-item__title">Выберите модель</h2>
+                        <p class="step-item__text">Подберите мебель в каталоге, при необходимости уточните размеры и обивку.</p>
+                      </div>
+                    </li>
+                    <li class="step-item">
+                      <span class="step-item__line" aria-hidden="true"></span>
+                      <span class="step-item__num">2</span>
+                      <div class="step-item__body">
+                        <h2 class="step-item__title">Оформите заказ</h2>
+                        <p class="step-item__text">Добавьте выбранные позиции в корзину и заполните контактные данные.</p>
+                      </div>
+                    </li>
+                    <li class="step-item">
+                      <span class="step-item__line" aria-hidden="true"></span>
+                      <span class="step-item__num">3</span>
+                      <div class="step-item__body">
+                        <h2 class="step-item__title">Подтвердите детали с менеджером</h2>
+                        <p class="step-item__text">Согласуйте наличие, сроки изготовления или доставки и удобное время.</p>
+                      </div>
+                    </li>
+                    <li class="step-item">
+                      <span class="step-item__line" aria-hidden="true"></span>
+                      <span class="step-item__num">4</span>
+                      <div class="step-item__body">
+                        <h2 class="step-item__title">Оплатите удобным способом</h2>
+                        <p class="step-item__text">Выберите подходящий способ оплаты из доступных в вашем магазине.</p>
+                      </div>
+                    </li>
+                    <li class="step-item">
+                      
+                      <span class="step-item__num">5</span>
+                      <div class="step-item__body">
+                        <h2 class="step-item__title">Получите и проверьте мебель</h2>
+                        <p class="step-item__text">Доставка, подъём, сборка и проверка качества при передаче заказа.</p>
+                      </div>
+                    </li>
+                  </ol>
+
+            <aside class="channels-card">
+              <h2 class="channels-card__title">Каналы связи</h2>
+              <ul class="channels-list">
+                
+                
+                
+              </ul>
+              <button type="button" class="btn btn--clay btn--xl btn--full channels-card__cta" data-nav="catalog" data-open-category="all">
+                Перейти в каталог
+              </button>
+            </aside>
+          </section>
+        </div>
+        
+        <div data-view="delivery" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">Доставка</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Доставка и сборка</h1>
+              <p class="page-intro__lead">Пример оформления страницы условий доставки, сроков и тарифов по зонам.</p>
+            </div>
+            <div class="delivery-highlights">
+                    
+                    <div class="delivery-highlights__box">
+                      <p class="delivery-highlights__val">Из наличия</p>
+                      <p class="delivery-highlights__note">Здесь указывается срок доставки складских позиций</p>
+                    </div>
+                    <div class="delivery-highlights__box">
+                      <p class="delivery-highlights__val">Под заказ</p>
+                      <p class="delivery-highlights__note">Здесь указывается срок изготовления индивидуальных заказов</p>
+                    </div>
+                  </div>
+          </section>
+
+          <section class="container zones-section">
+                  <h2 class="section-title">Условия по зонам</h2>
+                  <div class="table-scroll">
+                    <table class="zones-table">
+                      <thead>
+                        <tr><th>Зона</th><th>Стоимость</th><th>Срок</th></tr>
+                      </thead>
+                      <tbody>
+                        
+                        <tr>
+                          <td class="font-semibold">В пределах города</td>
+                          <td>Тариф по условиям магазина</td>
+                          <td class="text-muted">Срок доставки</td>
+                        </tr>
+                        <tr>
+                          <td class="font-semibold">Пригород и область</td>
+                          <td>Тариф по условиям магазина</td>
+                          <td class="text-muted">Срок доставки</td>
+                        </tr>
+                        <tr>
+                          <td class="font-semibold">Доставка в регионы</td>
+                          <td>Транспортной компанией</td>
+                          <td class="text-muted">По расчёту</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </section>
+
+          <section class="container delivery-bottom">
+                  <div>
+                          <h2 class="section-title">Подъём и сборка</h2>
+                          <dl class="kv-list">
+                            
+                            <div class="kv-list__row"><dt>Подъём на лифте</dt><dd>По тарифу салона</dd></div>
+                            <div class="kv-list__row"><dt>Подъём без лифта</dt><dd>По тарифу салона</dd></div>
+                            <div class="kv-list__row"><dt>Сборка мебели</dt><dd>По тарифу салона</dd></div>
+                          </dl>
+                        </div>
+                  <div>
+                          <h2 class="section-title">Важно знать</h2>
+                          <ul class="notes-list">
+                            <li>Перед доставкой рекомендуется уточнить габариты дверных проёмов и лифта.</li><li>Все условия и тарифы заполняются по актуальному прайсу вашей компании.</li>
+                          </ul>
+                        </div>
+                </section>
+
+          
+        </div>
+        
+        <div data-view="payment" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">Оплата</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Оплата</h1>
+              <p class="page-intro__lead">Пример оформления раздела способов оплаты и калькулятора рассрочки.</p>
+            </div>
+          </section>
+
+          <section class="container">
+                  <div class="installment-banner">
+                    <div>
+                      <h2 class="installment-banner__title">Рассрочка</h2>
+                      <p class="installment-banner__desc">При наличии партнёрской рассрочки здесь размещаются реальные сроки, условия и список банков-партнёров.</p>
+                    </div>
+                    <div class="installment-calc" data-installment-calc data-order-total="129900">
+                            <p class="text-muted" style="font-size: 14px">Пример расчёта на 129&nbsp;900&nbsp;₽</p>
+                            <div class="installment-calc__tabs" role="tablist">
+                              <button type="button" class="installment-calc__tab" data-months="3">3 мес</button><button type="button" class="installment-calc__tab" data-months="6">6 мес</button><button type="button" class="installment-calc__tab" data-months="10">10 мес</button><button type="button" class="installment-calc__tab is-active" data-months="12">12 мес</button>
+                            </div>
+                            <p class="installment-calc__monthly" data-installment-monthly>10&nbsp;825&nbsp;₽</p>
+                            <p class="text-muted" style="font-size: 14px">ориентировочный платёж в месяц</p>
+                          </div>
+                  </div>
+                </section>
+
+          <section class="container methods-section">
+                  <h2 class="section-title">Способы оплаты</h2>
+                  <ul class="methods-list">
+                    
+                    <li class="methods-list__item">
+                      <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2" /><line x1="2" x2="22" y1="10" y2="10" /></svg>
+                      <p class="methods-list__title">Банковской картой</p>
+                      <p class="methods-list__text">Оплата картой онлайн или через терминал в салоне.</p>
+                    </li>
+                    <li class="methods-list__item">
+                      <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true"><rect width="5" height="5" x="3" y="3" rx="1" /><rect width="5" height="5" x="16" y="3" rx="1" /><rect width="5" height="5" x="3" y="16" rx="1" /><path d="M21 16h-3a2 2 0 0 0-2 2v3" /><path d="M12 7v3a2 2 0 0 1-2 2H7" /><path d="M16 12h1" /><path d="M12 21v-1" /></svg>
+                      <p class="methods-list__title">СБП</p>
+                      <p class="methods-list__text">Быстрая оплата по QR-коду через приложение банка.</p>
+                    </li>
+                    <li class="methods-list__item">
+                      <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2" /><circle cx="12" cy="12" r="2" /><path d="M6 12h.01M18 12h.01" /></svg>
+                      <p class="methods-list__title">При получении</p>
+                      <p class="methods-list__text">Расчёт при передаче и проверке заказа (если поддерживается).</p>
+                    </li>
+                    <li class="methods-list__item">
+                      <svg class="icon icon--lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" /><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" /><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" /><path d="M10 6h4" /><path d="M10 10h4" /><path d="M10 14h4" /><path d="M10 18h4" /></svg>
+                      <p class="methods-list__title">Для юридических лиц</p>
+                      <p class="methods-list__text">Безналичный расчёт по счёту с закрывающими документами.</p>
+                    </li>
+                  </ul>
+                </section>
+        </div>
+        
+        <div data-view="warranty" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">Гарантии</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Гарантии и возврат</h1>
+              <p class="page-intro__lead">Пример структуры страницы гарантийных сроков и правил возврата.</p>
+            </div>
+          </section>
+
+          <section class="container warranty-top">
+                  <div>
+                          <h2 class="section-title">Сроки гарантии</h2>
+                          <dl class="warranty-terms">
+                            
+                            <div class="warranty-terms__row">
+                              <dt class="warranty-terms__part">Каркас изделия</dt>
+                              <dd class="warranty-terms__term">Срок</dd>
+                              <dd class="warranty-terms__note">Указывается по условиям производителя</dd>
+                            </div>
+                            <div class="warranty-terms__row">
+                              <dt class="warranty-terms__part">Механизмы трансформации</dt>
+                              <dd class="warranty-terms__term">Срок</dd>
+                              <dd class="warranty-terms__note">Указывается по условиям производителя</dd>
+                            </div>
+                            <div class="warranty-terms__row">
+                              <dt class="warranty-terms__part">Ткань и наполнитель</dt>
+                              <dd class="warranty-terms__term">Срок</dd>
+                              <dd class="warranty-terms__note">Указывается по условиям производителя</dd>
+                            </div>
+                          </dl>
+                        </div>
+                  <div class="return-card">
+                          <p class="return-card__days">Возврат</p>
+                          <h2 class="return-card__title">Условия обмена и возврата</h2>
+                          <p class="return-card__text">В этом блоке размещаются реальные правила возврата товаров из наличия и изделий, изготовленных под заказ.</p>
+                        </div>
+                </section>
+
+          <section class="container" style="padding-bottom: 80px">
+                  <ul class="notes-list">
+                    <li>Порядок обращения по гарантийным случаям и контакты сервисной службы заполняются индивидуально.</li>
+                  </ul>
+                </section>
+        </div>
+        
+        <div data-view="contacts" hidden>
+          <section class="container page-intro">
+            <p class="breadcrumbs">
+              <a href="#home" data-nav="home">Главная</a>
+              <span class="breadcrumbs__sep">/</span>
+              <span class="breadcrumbs__current">Контакты</span>
+            </p>
+            <div class="page-intro__head">
+              <h1 class="page-intro__title">Контакты</h1>
+              <p class="page-intro__lead">В готовом проекте здесь размещаются телефон, почта, мессенджеры, график работы и адреса ваших шоурумов.</p>
+            </div>
+            
+          </section>
+
+          
+
+          <section class="container contact-form-section">
+            <div>
+              <h2 class="section-title section-title--sm-5xl section-title--snug">Напишите нам</h2>
+              <p class="contact-form-section__lead">Демонстрационная форма обратной связи — сообщения никуда не отправляются.</p>
+            </div>
+
+            <form class="contact-form" data-contact-form>
+              <label class="field">
+                <span class="field__label">Имя</span>
+                <input type="text" name="name" placeholder="Ваше имя" class="input" />
+              </label>
+              <label class="field">
+                <span class="field__label">Email или телефон</span>
+                <input type="text" name="contact" placeholder="+7" class="input" />
+              </label>
+              <label class="field contact-form__full">
+                <span class="field__label">Сообщение</span>
+                <textarea rows="4" name="message" placeholder="Ваш вопрос…" class="input textarea"></textarea>
+              </label>
+              <button type="submit" class="btn btn--ink btn--xl contact-form__submit">Отправить</button>
+            </form>
+
+            <div class="form-success-card" data-contact-success hidden>
+              <span class="form-success-card__icon" aria-hidden="true"><svg class="icon icon--md" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span>
+              <p class="form-success-card__title">Демо-сообщение принято</p>
+              <p class="text-muted">Это демонстрационный концепт сайта — отправка данных отключена.</p>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      
+      <footer class="site-footer">
+        <div class="container site-footer__grid">
+          <div class="site-footer__brand">
+            
+            <p class="site-footer__desc">Универсальный концепт интернет-магазина (Концепт B). После согласования заполняется вашим логотипом, каталогом, ценами и контактами.</p>
+          </div>
+          
+          <div>
+            <p class="site-footer__col-title">Покупателям</p>
+            <ul class="site-footer__list">
+              <li><a href="#how" data-nav="how">Как купить</a></li>
+              <li><a href="#delivery" data-nav="delivery">Доставка</a></li>
+              <li><a href="#payment" data-nav="payment">Оплата</a></li>
+              <li><a href="#warranty" data-nav="warranty">Гарантии</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="site-footer__col-title">Разделы</p>
+            <ul class="site-footer__list">
+              <li><a href="#about" data-nav="about">О магазине</a></li>
+              <li><a href="#catalog" data-nav="catalog">Каталог</a></li>
+              <li><a href="#contacts" data-nav="contacts">Контакты</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="site-footer__col-title">Связаться</p>
+            <p class="site-footer__meta">Контактные данные, график работы и адрес будут размещены здесь.</p>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <p class="container site-footer__copyright">Демо-концепт, не официальный сайт · Универсальный пример дизайна без привязки к бренду.</p>
+        </div>
+      </footer>
+    </div>
+    <script id="store-data" type="application/json">{"slug":"concept-shop","name":"","concept":"shop","heroImage":"https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg","showroomImage":"https://cdn.magicpatterns.com/patterns/generated-images/50f28fe0-c854-4897-82f5-5fe08e6e828d.jpg","hero":{"description":"Пример структуры интернет-магазина с каталогом, фильтрами, карточкой товара, корзиной, профилем и информационными разделами — сюда добавляются ваш бренд, ассортимент и условия."},"categories":[{"id":"sofas","name":"Диваны","count":null,"image":null},{"id":"armchairs","name":"Кресла","count":null,"image":null},{"id":"tables","name":"Столы","count":null,"image":null},{"id":"chairs","name":"Стулья","count":null,"image":null},{"id":"beds","name":"Кровати","count":null,"image":null},{"id":"storage","name":"Хранение","count":null,"image":null},{"id":"lighting","name":"Освещение","count":null,"image":null}],"products":[{"id":"demo-sofa-3","name":"Модульный диван в ткани букле","category":"sofas","material":"Букле, массив дерева","price":129900,"oldPrice":null,"size":"226 × 94 × 78 см","tag":"Хит","inStock":true,"image":"https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg","specs":[{"label":"Наполнитель","value":"ППУ высокой эластичности"},{"label":"Уход","value":"Съёмные чехлы, сухая чистка"}]},{"id":"demo-armchair-1","name":"Интерьерное кресло на деревянном каркасе","category":"armchairs","material":"Шерсть, массив ореха","price":54900,"oldPrice":64600,"size":"72 × 80 × 76 см","tag":"−15%","inStock":true,"image":"https://cdn.magicpatterns.com/patterns/generated-images/ad4f052c-a861-4c3a-aaca-bab6a853aca0.jpg","specs":[{"label":"Каркас","value":"Массив дерева"}]},{"id":"demo-table-120","name":"Обеденный стол из массива, Ø 120","category":"tables","material":"Массив дуба","price":89900,"oldPrice":null,"size":"Ø 120 × 75 см","tag":"Новинка","inStock":true,"image":"https://cdn.magicpatterns.com/patterns/generated-images/86a8197c-7862-46cd-84c3-aae7bde50e3e.jpg","specs":[{"label":"Форма","value":"Круглая столешница"}]},{"id":"demo-chair-1","name":"Обеденный стул с плетёным сиденьем","category":"chairs","material":"Массив дерева, шнур","price":18400,"oldPrice":null,"size":"55 × 52 × 76 см","tag":"Хит","inStock":true,"image":"https://cdn.magicpatterns.com/patterns/generated-images/7700bf7d-423b-4583-bb17-3a192b02094b.jpg","specs":[{"label":"Каркас","value":"Массив дерева"}]},{"id":"demo-bed-160","name":"Двуспальная кровать с мягким изголовьем, 160","category":"beds","material":"Лён, деревянный каркас","price":98500,"oldPrice":null,"size":"176 × 214 × 96 см","tag":null,"inStock":false,"image":"https://cdn.magicpatterns.com/patterns/generated-images/37ef1d51-ef35-42cf-9675-93ff380bdac7.jpg","specs":[{"label":"Спальное место","value":"160 × 200 см"}]},{"id":"demo-dresser","name":"Комод в отделке из натурального шпона","category":"storage","material":"Шпон дуба, сталь","price":74900,"oldPrice":null,"size":"160 × 45 × 80 см","tag":"Новинка","inStock":true,"image":"https://cdn.magicpatterns.com/patterns/generated-images/55e78069-6440-43f9-9577-b2d906bed95e.jpg","specs":[{"label":"Основание","value":"Металл"}]},{"id":"demo-lamp","name":"Напольный торшер с текстильным абажуром","category":"lighting","material":"Металл, плиссе-лён","price":26900,"oldPrice":null,"size":"Ø 45 × 158 см","tag":null,"inStock":true,"image":"https://cdn.magicpatterns.com/patterns/generated-images/aec31dcc-9551-44c3-bf4b-629e5d952008.jpg"},{"id":"demo-sofa-2","name":"Двухместный диван для компактной гостиной","category":"sofas","material":"Букле, массив дерева","price":104900,"oldPrice":null,"size":"186 × 94 × 78 см","tag":null,"inStock":true,"image":"https://cdn.magicpatterns.com/patterns/generated-images/0b876452-f234-4f11-aea0-0d06b5f6480e.jpg"},{"id":"demo-armchair-lounge","name":"Кресло-лаунж для зоны отдыха","category":"armchairs","material":"Шерсть, орех","price":61900,"oldPrice":null,"size":"78 × 86 × 72 см","tag":null,"inStock":true,"image":"https://cdn.magicpatterns.com/patterns/generated-images/ad4f052c-a861-4c3a-aaca-bab6a853aca0.jpg"},{"id":"demo-chair-arm","name":"Стул с подлокотниками из массива","category":"chairs","material":"Массив дерева, шнур","price":22900,"oldPrice":null,"size":"58 × 52 × 76 см","tag":null,"inStock":true,"image":"https://cdn.magicpatterns.com/patterns/generated-images/7700bf7d-423b-4583-bb17-3a192b02094b.jpg"},{"id":"demo-table-140","name":"Круглый обеденный стол, Ø 140","category":"tables","material":"Массив дуба","price":104900,"oldPrice":null,"size":"Ø 140 × 75 см","tag":null,"inStock":false,"image":"https://cdn.magicpatterns.com/patterns/generated-images/86a8197c-7862-46cd-84c3-aae7bde50e3e.jpg"},{"id":"demo-sideboard","name":"Компактная тумба для гостиной","category":"storage","material":"Шпон дуба, сталь","price":42900,"oldPrice":50500,"size":"100 × 45 × 70 см","tag":"−15%","inStock":true,"image":"https://cdn.magicpatterns.com/patterns/generated-images/55e78069-6440-43f9-9577-b2d906bed95e.jpg"}]}</script>
+  </body>
+</html>
